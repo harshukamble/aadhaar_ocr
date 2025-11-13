@@ -1,0 +1,7 @@
+\
+__pycache__/
+*.pyc
+data/synthetic_data/images/*
+data/synthetic_data/labels/*
+/venv/
+*.log

@@ -1,0 +1,20 @@
+{
+  "image": "synthetic_000001.jpg",
+  "fields": {
+    "Name": {
+      "value": "NAME 1 SAMPLE"
+    },
+    "DOB": {
+      "value": "20-12-1957"
+    },
+    "Aadhaar": {
+      "value": "346894065744"
+    },
+    "Mobile": {
+      "value": "7661327928"
+    },
+    "Address": {
+      "value": "79 Sample Street, City-1"
+    }
+  }
+}

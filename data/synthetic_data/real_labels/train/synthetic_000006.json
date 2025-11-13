@@ -1,0 +1,20 @@
+{
+  "image": "synthetic_000006.jpg",
+  "fields": {
+    "Name": {
+      "value": "NAME 6 SAMPLE"
+    },
+    "DOB": {
+      "value": "02-07-1965"
+    },
+    "Aadhaar": {
+      "value": "340623987427"
+    },
+    "Mobile": {
+      "value": "7340674860"
+    },
+    "Address": {
+      "value": "986 Sample Street, City-6"
+    }
+  }
+}
